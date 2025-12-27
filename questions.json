@@ -1,0 +1,14 @@
+[
+  {
+    "question": "Python에서 리스트는 변경 가능한가?",
+    "answer": "yes"
+  },
+  {
+    "question": "튜플은 변경 가능한가?",
+    "answer": "no"
+  },
+  {
+    "question": "Python의 정수 자료형 이름은?",
+    "answer": "int"
+  }
+]
